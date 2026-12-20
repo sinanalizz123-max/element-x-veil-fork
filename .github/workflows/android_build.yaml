@@ -2,7 +2,7 @@ name: Element X Android Build
 
 on:
   push:
-    branches: [main]
+    branches: [element-veil, main]
   workflow_dispatch:
 
 permissions:
